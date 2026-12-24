@@ -1,0 +1,26 @@
+{
+  "name": "Đứng, đi bộ và ngồi",
+  "hz": 50,
+  "steps": [
+    {
+      "action": "Standing",
+      "seconds": 10
+    },
+    {
+      "action": "Walking",
+      "seconds": 30
+    },
+    {
+      "action": "Standing",
+      "seconds": 5
+    },
+    {
+      "action": "SittingDown",
+      "seconds": 4
+    },
+    {
+      "action": "Sitting",
+      "seconds": 15
+    }
+  ]
+}

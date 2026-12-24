@@ -1,5 +1,16 @@
-# Excluded workspace folders
-/newvs/app_clone/
+# Excluded workspace folders (keep only whitelisted VS2 & ESP32 source in app_clone)
+/newvs/app_clone/*
+!/newvs/app_clone/esp32_remote/
+!/newvs/app_clone/newvs/
+/newvs/app_clone/newvs/*
+!/newvs/app_clone/newvs/VS2/
+/newvs/app_clone/newvs/VS2/*
+!/newvs/app_clone/newvs/VS2/features/
+!/newvs/app_clone/newvs/VS2/examples/
+!/newvs/app_clone/newvs/VS2/tests/
+!/newvs/app_clone/newvs/VS2/build.py
+!/newvs/app_clone/newvs/VS2/verify.py
+!/newvs/app_clone/newvs/VS2/README.md
 
 # Android / Gradle build & cache
 .gradle/
@@ -31,3 +42,5 @@ Thumbs.db
 *.zip
 *.log
 decoded/
+
+!/newvs/app_clone/newvs/VS2/examples/*.zip

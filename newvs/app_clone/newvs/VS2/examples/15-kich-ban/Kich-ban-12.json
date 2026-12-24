@@ -1,0 +1,156 @@
+{
+  "name": "Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát)",
+  "hz": 100,
+  "steps": [
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 4.9
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 3.3
+    },
+    {
+      "action": "WalkStoop",
+      "vi": "Đi khom lưng",
+      "seconds": 5.0
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 6.5
+    },
+    {
+      "action": "SittingDown",
+      "vi": "Ngồi xuống",
+      "seconds": 5.7
+    },
+    {
+      "action": "Sitting",
+      "vi": "Ngồi",
+      "seconds": 4.8
+    },
+    {
+      "action": "LyingDown",
+      "vi": "Nằm xuống",
+      "seconds": 6.5
+    },
+    {
+      "action": "Lying",
+      "vi": "Nằm",
+      "seconds": 3.3
+    },
+    {
+      "action": "Rising",
+      "vi": "Ngồi dậy",
+      "seconds": 6.3
+    },
+    {
+      "action": "Sitting",
+      "vi": "Ngồi",
+      "seconds": 3.0
+    },
+    {
+      "action": "StandUp",
+      "vi": "Đứng dậy",
+      "seconds": 6.1
+    },
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 3.0
+    },
+    {
+      "action": "WalkStoop",
+      "vi": "Đi khom lưng",
+      "seconds": 3.3
+    },
+    {
+      "action": "Crawling",
+      "vi": "Bò thấp",
+      "seconds": 6.0
+    },
+    {
+      "action": "LyingDown",
+      "vi": "Nằm xuống",
+      "seconds": 4.0
+    },
+    {
+      "action": "Slithering",
+      "vi": "Bò trườn",
+      "seconds": 4.2
+    },
+    {
+      "action": "Lying",
+      "vi": "Nằm",
+      "seconds": 5.7
+    },
+    {
+      "action": "Rising",
+      "vi": "Ngồi dậy",
+      "seconds": 3.2
+    },
+    {
+      "action": "Sitting",
+      "vi": "Ngồi",
+      "seconds": 4.4
+    },
+    {
+      "action": "StandUp",
+      "vi": "Đứng dậy",
+      "seconds": 4.6
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 7.0
+    },
+    {
+      "action": "UpStair",
+      "vi": "Lên cầu thang",
+      "seconds": 3.1
+    },
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 6.7
+    },
+    {
+      "action": "DownStair",
+      "vi": "Xuống cầu thang",
+      "seconds": 3.9
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 5.6
+    },
+    {
+      "action": "Jogging",
+      "vi": "Chạy bộ",
+      "seconds": 4.5
+    },
+    {
+      "action": "Jumping",
+      "vi": "Nhảy",
+      "seconds": 3.4
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 6.2
+    },
+    {
+      "action": "Falling",
+      "vi": "Ngã",
+      "seconds": 5.5
+    },
+    {
+      "action": "Lying",
+      "vi": "Nằm",
+      "seconds": 4.1
+    }
+  ]
+}

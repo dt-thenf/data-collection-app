@@ -1,0 +1,131 @@
+{
+  "name": "Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy)",
+  "hz": 100,
+  "steps": [
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 4.5
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 6.5
+    },
+    {
+      "action": "WalkStoop",
+      "vi": "Đi khom lưng",
+      "seconds": 5.5
+    },
+    {
+      "action": "Crawling",
+      "vi": "Bò thấp",
+      "seconds": 4.9
+    },
+    {
+      "action": "LyingDown",
+      "vi": "Nằm xuống",
+      "seconds": 4.0
+    },
+    {
+      "action": "Slithering",
+      "vi": "Bò trườn",
+      "seconds": 6.6
+    },
+    {
+      "action": "Crawling",
+      "vi": "Bò thấp",
+      "seconds": 4.2
+    },
+    {
+      "action": "WalkStoop",
+      "vi": "Đi khom lưng",
+      "seconds": 6.6
+    },
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 7.0
+    },
+    {
+      "action": "SittingDown",
+      "vi": "Ngồi xuống",
+      "seconds": 7.0
+    },
+    {
+      "action": "Sitting",
+      "vi": "Ngồi",
+      "seconds": 3.7
+    },
+    {
+      "action": "LyingDown",
+      "vi": "Nằm xuống",
+      "seconds": 4.5
+    },
+    {
+      "action": "Lying",
+      "vi": "Nằm",
+      "seconds": 5.3
+    },
+    {
+      "action": "Rising",
+      "vi": "Ngồi dậy",
+      "seconds": 6.5
+    },
+    {
+      "action": "Sitting",
+      "vi": "Ngồi",
+      "seconds": 4.3
+    },
+    {
+      "action": "StandUp",
+      "vi": "Đứng dậy",
+      "seconds": 4.7
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 6.4
+    },
+    {
+      "action": "UpStair",
+      "vi": "Lên cầu thang",
+      "seconds": 3.2
+    },
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 6.1
+    },
+    {
+      "action": "DownStair",
+      "vi": "Xuống cầu thang",
+      "seconds": 5.8
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 3.1
+    },
+    {
+      "action": "Jogging",
+      "vi": "Chạy bộ",
+      "seconds": 3.1
+    },
+    {
+      "action": "Jumping",
+      "vi": "Nhảy",
+      "seconds": 6.9
+    },
+    {
+      "action": "Falling",
+      "vi": "Ngã",
+      "seconds": 5.1
+    },
+    {
+      "action": "Lying",
+      "vi": "Nằm",
+      "seconds": 4.6
+    }
+  ]
+}

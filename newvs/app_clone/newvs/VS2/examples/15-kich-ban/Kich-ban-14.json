@@ -1,0 +1,146 @@
+{
+  "name": "Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ)",
+  "hz": 100,
+  "steps": [
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 5.0
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 4.3
+    },
+    {
+      "action": "Jumping",
+      "vi": "Nhảy",
+      "seconds": 5.0
+    },
+    {
+      "action": "Jogging",
+      "vi": "Chạy bộ",
+      "seconds": 3.9
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 6.3
+    },
+    {
+      "action": "UpStair",
+      "vi": "Lên cầu thang",
+      "seconds": 4.8
+    },
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 6.8
+    },
+    {
+      "action": "DownStair",
+      "vi": "Xuống cầu thang",
+      "seconds": 3.0
+    },
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 6.9
+    },
+    {
+      "action": "SittingDown",
+      "vi": "Ngồi xuống",
+      "seconds": 5.9
+    },
+    {
+      "action": "Sitting",
+      "vi": "Ngồi",
+      "seconds": 3.5
+    },
+    {
+      "action": "LyingDown",
+      "vi": "Nằm xuống",
+      "seconds": 3.0
+    },
+    {
+      "action": "Lying",
+      "vi": "Nằm",
+      "seconds": 4.6
+    },
+    {
+      "action": "Rising",
+      "vi": "Ngồi dậy",
+      "seconds": 6.0
+    },
+    {
+      "action": "Sitting",
+      "vi": "Ngồi",
+      "seconds": 3.1
+    },
+    {
+      "action": "StandUp",
+      "vi": "Đứng dậy",
+      "seconds": 6.2
+    },
+    {
+      "action": "Standing",
+      "vi": "Đứng",
+      "seconds": 6.6
+    },
+    {
+      "action": "WalkStoop",
+      "vi": "Đi khom lưng",
+      "seconds": 6.7
+    },
+    {
+      "action": "Crawling",
+      "vi": "Bò thấp",
+      "seconds": 4.8
+    },
+    {
+      "action": "LyingDown",
+      "vi": "Nằm xuống",
+      "seconds": 4.0
+    },
+    {
+      "action": "Slithering",
+      "vi": "Bò trườn",
+      "seconds": 3.9
+    },
+    {
+      "action": "Lying",
+      "vi": "Nằm",
+      "seconds": 5.8
+    },
+    {
+      "action": "Rising",
+      "vi": "Ngồi dậy",
+      "seconds": 6.6
+    },
+    {
+      "action": "Sitting",
+      "vi": "Ngồi",
+      "seconds": 7.0
+    },
+    {
+      "action": "StandUp",
+      "vi": "Đứng dậy",
+      "seconds": 4.3
+    },
+    {
+      "action": "Walking",
+      "vi": "Đi bộ",
+      "seconds": 6.2
+    },
+    {
+      "action": "Falling",
+      "vi": "Ngã",
+      "seconds": 6.5
+    },
+    {
+      "action": "Lying",
+      "vi": "Nằm",
+      "seconds": 3.9
+    }
+  ]
+}

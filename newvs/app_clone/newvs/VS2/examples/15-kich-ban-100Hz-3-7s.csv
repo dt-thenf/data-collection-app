@@ -1,0 +1,417 @@
+﻿Kịch bản;Hz;Hành động;Thời lượng (giây)
+Kịch bản 01;100;Đứng;6,5
+Kịch bản 01;100;Đi bộ;6,2
+Kịch bản 01;100;Đi khom lưng;3,4
+Kịch bản 01;100;Đi bộ;6,5
+Kịch bản 01;100;Đứng;3,6
+Kịch bản 01;100;Ngồi xuống;3,6
+Kịch bản 01;100;Ngồi;3,7
+Kịch bản 01;100;Nằm xuống;4,0
+Kịch bản 01;100;Nằm;6,5
+Kịch bản 01;100;Ngồi dậy;4,7
+Kịch bản 01;100;Ngồi;6,2
+Kịch bản 01;100;Đứng dậy;3,1
+Kịch bản 01;100;Đi bộ;5,1
+Kịch bản 01;100;Đi khom lưng;3,2
+Kịch bản 01;100;Bò thấp;4,9
+Kịch bản 01;100;Nằm xuống;4,0
+Kịch bản 01;100;Bò trườn;6,2
+Kịch bản 01;100;Nằm;3,2
+Kịch bản 01;100;Ngồi dậy;3,4
+Kịch bản 01;100;Ngồi;6,1
+Kịch bản 01;100;Đứng dậy;6,3
+Kịch bản 01;100;Đi bộ;6,8
+Kịch bản 01;100;Lên cầu thang;6,4
+Kịch bản 01;100;Đứng;6,0
+Kịch bản 01;100;Xuống cầu thang;7,0
+Kịch bản 01;100;Đi bộ;4,8
+Kịch bản 01;100;Nhảy;5,1
+Kịch bản 01;100;Chạy bộ;6,1
+Kịch bản 01;100;Ngã;4,1
+Kịch bản 01;100;Nằm;4,6
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đứng;5,7
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đi bộ;6,4
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Lên cầu thang;6,2
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đứng;3,1
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đi bộ;3,6
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Ngồi xuống;6,1
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Ngồi;3,4
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Nằm xuống;7,0
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Nằm;5,9
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Ngồi dậy;3,0
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Ngồi;3,1
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đứng dậy;5,9
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đứng;4,3
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đi khom lưng;6,6
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Bò thấp;5,2
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Nằm xuống;4,0
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Bò trườn;5,6
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Nằm;4,8
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Ngồi dậy;7,0
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Ngồi;4,6
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đứng dậy;3,6
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đi bộ;6,0
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Xuống cầu thang;3,1
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đi bộ;6,7
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Nhảy;4,9
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Đi bộ;3,5
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Chạy bộ;6,8
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Ngã;6,6
+Kịch bản 02 (Tiếp cận tầng cao trước → Khói dày → Vấp ngã khi chạy rút lui);100;Nằm;3,7
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đứng;6,6
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Chạy bộ;6,8
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đi bộ;3,8
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đi khom lưng;5,8
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Bò thấp;5,5
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Nằm xuống;4,0
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Bò trườn;6,0
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Nằm;6,5
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Ngồi dậy;4,5
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Ngồi;5,4
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đứng dậy;5,4
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đứng;5,5
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Ngồi xuống;4,0
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Ngồi;4,8
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Nằm xuống;4,6
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Nằm;6,9
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Ngồi dậy;6,0
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Ngồi;4,0
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đứng dậy;5,7
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đi bộ;6,5
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Lên cầu thang;6,5
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đứng;6,0
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Xuống cầu thang;4,6
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Đi bộ;5,7
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Nhảy;6,3
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Ngã;3,3
+Kịch bản 03 (Tác nghiệp mặt phẳng → Lên/xuống cầu thang → Ngã khi vượt chướng ngại vật);100;Nằm;5,8
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đứng;3,9
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Ngồi xuống;3,4
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Ngồi;3,2
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Nằm xuống;6,6
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Nằm;3,9
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Ngồi dậy;6,1
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Ngồi;4,0
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đứng dậy;4,5
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đứng;4,0
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Chạy bộ;6,2
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đi bộ;5,0
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đứng;6,5
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Lên cầu thang;5,5
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đứng;3,0
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đi khom lưng;5,8
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Bò thấp;6,3
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Nằm xuống;4,0
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Bò trườn;5,7
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Nằm;6,1
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Ngồi dậy;6,5
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Ngồi;4,0
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đứng dậy;3,4
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đi bộ;6,9
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Xuống cầu thang;6,1
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đi bộ;4,0
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Nhảy;5,6
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Đi bộ;6,8
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Ngã;3,8
+Kịch bản 04 (Trực chiến → Triển khai khẩn cấp → Mệt mỏi nghỉ ngơi → Sự cố cuối ca);100;Nằm;6,3
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đứng;4,4
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Ngồi xuống;3,0
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Ngồi;6,5
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Nằm xuống;7,0
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Nằm;5,8
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Ngồi dậy;6,2
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Ngồi;3,7
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đứng dậy;6,8
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đứng;7,0
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Chạy bộ;4,6
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Nhảy;4,9
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đứng;6,2
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Lên cầu thang;6,4
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đứng;6,2
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Xuống cầu thang;7,0
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đi bộ;3,0
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đi khom lưng;3,2
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Bò thấp;3,3
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Nằm xuống;4,0
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Bò trườn;5,8
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Nằm;5,0
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Ngồi dậy;3,4
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Ngồi;3,8
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đứng dậy;4,7
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Đi bộ;6,1
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Ngã;4,6
+Kịch bản 05 (Từ trạng thái nằm nghỉ bật dậy triển khai nhanh → Ngã khi leo/nhảy);100;Nằm;3,1
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Đứng;4,8
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Đi khom lưng;3,1
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Bò thấp;4,5
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Nằm xuống;4,0
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Bò trườn;5,0
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Nằm;4,3
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Ngồi dậy;3,2
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Ngồi;5,9
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Đứng dậy;5,4
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Đi bộ;6,5
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Lên cầu thang;3,2
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Đứng;6,6
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Xuống cầu thang;3,0
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Đứng;5,3
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Ngồi xuống;5,5
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Ngồi;6,7
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Nằm xuống;6,5
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Nằm;3,6
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Ngồi dậy;6,9
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Ngồi;4,9
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Đứng dậy;3,8
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Đứng;4,4
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Nhảy;4,1
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Chạy bộ;6,2
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Ngã;3,9
+Kịch bản 06 (Bò liên tục từ đầu phiên → Đứng dậy chạy → Vấp ngã);100;Nằm;4,2
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đứng;6,5
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Lên cầu thang;6,8
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đứng;6,9
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Xuống cầu thang;5,1
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đi bộ;6,7
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Lên cầu thang;5,4
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đứng;6,2
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Xuống cầu thang;7,0
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đứng;4,1
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Ngồi xuống;5,2
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Ngồi;6,5
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Nằm xuống;4,0
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Nằm;4,6
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Ngồi dậy;3,8
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Ngồi;3,6
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đứng dậy;4,9
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đứng;5,7
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đi khom lưng;5,6
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Bò thấp;3,8
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Nằm xuống;4,0
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Bò trườn;5,9
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Nằm;4,3
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Ngồi dậy;3,6
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Ngồi;4,8
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đứng dậy;4,5
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Đứng;3,5
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Nhảy;3,5
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Chạy bộ;6,8
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Ngã;4,7
+Kịch bản 07 (Di chuyển nhanh đảo chiều cầu thang → Nghỉ giữa chừng → Ngã khi chạy);100;Nằm;4,4
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đứng;4,5
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đi bộ;6,5
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đi khom lưng;5,5
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Bò thấp;4,9
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Nằm xuống;4,0
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Bò trườn;6,6
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Bò thấp;4,2
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đi khom lưng;6,6
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đứng;7,0
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Ngồi xuống;7,0
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Ngồi;3,7
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Nằm xuống;4,5
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Nằm;5,3
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Ngồi dậy;6,5
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Ngồi;4,3
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đứng dậy;4,7
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đi bộ;6,4
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Lên cầu thang;3,2
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đứng;6,1
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Xuống cầu thang;5,8
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Đi bộ;3,1
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Chạy bộ;3,1
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Nhảy;6,9
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Ngã;5,1
+Kịch bản 08 (Tìm kiếm trong không gian thấp → Nghỉ → Rút lên tầng → Sự cố khi chạy);100;Nằm;4,6
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đứng;3,2
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đi bộ;6,6
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Lên cầu thang;4,3
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đứng;5,8
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Ngồi xuống;3,3
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Ngồi;4,2
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Nằm xuống;5,6
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Nằm;3,4
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Ngồi dậy;5,1
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Ngồi;4,6
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đứng dậy;5,1
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đi bộ;6,1
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Xuống cầu thang;6,9
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đi bộ;3,4
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đi khom lưng;6,8
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Bò thấp;3,8
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Nằm xuống;4,0
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Bò trườn;4,6
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Nằm;3,4
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Ngồi dậy;6,8
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Ngồi;4,9
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đứng dậy;3,1
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Đi bộ;4,0
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Nhảy;3,7
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Chạy bộ;6,0
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Ngã;6,2
+Kịch bản 09 (Tiếp cận bằng thang → Xuống tầng → Bò kiểm tra → Vấp ngã cuối phiên);100;Nằm;4,8
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đứng;4,4
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Chạy bộ;4,1
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Nhảy;5,7
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đi bộ;6,1
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Lên cầu thang;3,4
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đứng;6,4
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Xuống cầu thang;3,5
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đi bộ;6,5
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Ngồi xuống;3,6
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Ngồi;5,7
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Nằm xuống;4,9
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Nằm;6,3
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Ngồi dậy;6,1
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Ngồi;4,0
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đứng dậy;4,0
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đứng;5,9
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đi khom lưng;4,3
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Bò thấp;6,5
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Nằm xuống;4,0
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Bò trườn;5,0
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Nằm;4,4
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Ngồi dậy;5,3
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Ngồi;5,8
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đứng dậy;3,6
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Đi bộ;6,4
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Ngã;4,5
+Kịch bản 10 (Tác nghiệp cường độ cao → Mệt mỏi nghỉ dài → Di chuyển lại & Ngã);100;Nằm;5,3
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đứng;6,9
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đi bộ;3,4
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Ngồi xuống;3,8
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Ngồi;4,0
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Nằm xuống;3,0
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Nằm;4,4
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Ngồi dậy;6,8
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Ngồi;4,5
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đứng dậy;4,4
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đứng;4,9
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đi khom lưng;3,2
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Bò thấp;4,2
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Nằm xuống;4,0
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Bò trườn;6,0
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Nằm;5,0
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Ngồi dậy;4,0
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Ngồi;5,2
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đứng dậy;3,9
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đi bộ;6,2
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Lên cầu thang;5,4
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đứng;6,4
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Xuống cầu thang;3,6
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Đi bộ;5,0
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Chạy bộ;5,5
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Nhảy;6,5
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Ngã;3,4
+Kịch bản 11 (Đi bộ trinh sát → Ngồi nghỉ → Khói dày bò qua → Lên/xuống cầu thang & Ngã);100;Nằm;4,6
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đứng;4,9
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đi bộ;3,3
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đi khom lưng;5,0
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đi bộ;6,5
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Ngồi xuống;5,7
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Ngồi;4,8
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Nằm xuống;6,5
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Nằm;3,3
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Ngồi dậy;6,3
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Ngồi;3,0
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đứng dậy;6,1
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đứng;3,0
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đi khom lưng;3,3
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Bò thấp;6,0
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Nằm xuống;4,0
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Bò trườn;4,2
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Nằm;5,7
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Ngồi dậy;3,2
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Ngồi;4,4
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đứng dậy;4,6
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đi bộ;7,0
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Lên cầu thang;3,1
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đứng;6,7
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Xuống cầu thang;3,9
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đi bộ;5,6
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Chạy bộ;4,5
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Nhảy;3,4
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Đi bộ;6,2
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Ngã;5,5
+Kịch bản 12 (Tuần tra nhiều chặng → Bò vào hốc sụp đổ → Vấp ngã khi chạy thoát);100;Nằm;4,1
+Kịch bản 13;100;Đứng;4,8
+Kịch bản 13;100;Ngồi xuống;3,4
+Kịch bản 13;100;Ngồi;4,6
+Kịch bản 13;100;Nằm xuống;4,0
+Kịch bản 13;100;Nằm;4,0
+Kịch bản 13;100;Ngồi dậy;3,0
+Kịch bản 13;100;Ngồi;6,6
+Kịch bản 13;100;Đứng dậy;6,4
+Kịch bản 13;100;Đứng;5,1
+Kịch bản 13;100;Chạy bộ;6,0
+Kịch bản 13;100;Đi bộ;6,1
+Kịch bản 13;100;Lên cầu thang;3,1
+Kịch bản 13;100;Đứng;6,8
+Kịch bản 13;100;Xuống cầu thang;4,0
+Kịch bản 13;100;Đi bộ;3,4
+Kịch bản 13;100;Đi khom lưng;4,8
+Kịch bản 13;100;Bò thấp;6,8
+Kịch bản 13;100;Nằm xuống;4,0
+Kịch bản 13;100;Bò trườn;6,8
+Kịch bản 13;100;Nằm;4,5
+Kịch bản 13;100;Ngồi dậy;4,5
+Kịch bản 13;100;Ngồi;6,6
+Kịch bản 13;100;Đứng dậy;4,6
+Kịch bản 13;100;Đứng;6,3
+Kịch bản 13;100;Nhảy;6,6
+Kịch bản 13;100;Ngã;4,5
+Kịch bản 13;100;Nằm;4,5
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đứng;5,0
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đi bộ;4,3
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Nhảy;5,0
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Chạy bộ;3,9
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đi bộ;6,3
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Lên cầu thang;4,8
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đứng;6,8
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Xuống cầu thang;3,0
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đứng;6,9
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Ngồi xuống;5,9
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Ngồi;3,5
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Nằm xuống;3,0
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Nằm;4,6
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Ngồi dậy;6,0
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Ngồi;3,1
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đứng dậy;6,2
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đứng;6,6
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đi khom lưng;6,7
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Bò thấp;4,8
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Nằm xuống;4,0
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Bò trườn;3,9
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Nằm;5,8
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Ngồi dậy;6,6
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Ngồi;7,0
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đứng dậy;4,3
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Đi bộ;6,2
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Ngã;6,5
+Kịch bản 14 (Nhảy vượt vật cản trước → Xuống cầu thang → Bò trườn → Ngã khi đi bộ);100;Nằm;3,9
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đứng;6,5
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Lên cầu thang;3,7
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đứng;6,5
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Xuống cầu thang;3,6
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đi bộ;5,5
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Ngồi xuống;3,2
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Ngồi;3,1
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Nằm xuống;6,5
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Nằm;5,3
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Ngồi dậy;6,8
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Ngồi;4,4
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đứng dậy;6,3
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đứng;3,7
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đi khom lưng;3,7
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Bò thấp;4,2
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Nằm xuống;4,0
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Bò trườn;3,0
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Nằm;4,5
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Ngồi dậy;6,2
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Ngồi;5,3
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đứng dậy;6,9
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đứng;5,6
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Nhảy;4,0
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Chạy bộ;5,4
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Đi bộ;6,4
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Ngã;3,8
+Kịch bản 15 (Đảo chiều cầu thang & Thang → Bò thấp thoát khói → Kiệt sức ngã);100;Nằm;5,8
