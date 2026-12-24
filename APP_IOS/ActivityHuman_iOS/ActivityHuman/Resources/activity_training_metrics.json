@@ -1,0 +1,17 @@
+{
+  "note": "Thay các giá trị này bằng file metrics Colab sau khi train. -1 = chưa có dữ liệu.",
+  "test_accuracy_percent": -1,
+  "per_class_recall_percent": {
+    "Walking": -1,
+    "Standing": -1,
+    "Lying": -1,
+    "Sitting": -1,
+    "Running": -1,
+    "BentWalking": -1,
+    "LowCrawl": -1,
+    "Crawling": -1,
+    "Falling": -1,
+    "Jumping": -1,
+    "Climbing": -1
+  }
+}

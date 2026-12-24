@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_overview"
+        android:id="@+id/nav_overview"
+        android:title="@string/overview"/>
+    <item
+        android:icon="@drawable/ic_report"
+        android:id="@+id/nav_report"
+        android:title="@string/report"/>
+    <item
+        android:icon="@drawable/ic_history"
+        android:id="@+id/nav_history"
+        android:title="@string/history"/>
+    <item
+        android:icon="@drawable/ic_watch"
+        android:id="@+id/nav_device"
+        android:title="@string/device"/>
+</menu>

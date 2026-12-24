@@ -1,0 +1,19 @@
+{
+  "app/src/main/res/drawable/bg_round_blue.xml": "a9a9329fb744c736fe3a5bf592187dbbd27bfac7bfbd5a9bdcdd41654a7b0a91",
+  "app/src/main/res/drawable/bg_round_cyan.xml": "3a03b694d807ea163c6bb99da406b67278e462214975390089a17e8e8cc6163f",
+  "app/src/main/res/drawable/bg_round_green.xml": "550bdebecd6572ea1209f98abcfc8a5fa64423c032042f4ac8dfc5c40b9963b2",
+  "app/src/main/res/drawable/bg_round_orange.xml": "00f5d6cf4bbc8d5b905ab8d953c42f51d1d4c7e02f8a9f4fb6666ded80b982b9",
+  "app/src/main/res/drawable/bg_round_purple.xml": "7d2cb54ec95ddbcbf21a4197f7b20e43f861aa4b698076a67b0a1b3aaf24384b",
+  "app/src/main/res/drawable/bg_round_red.xml": "a75026b61d83a7e867283cd60a99dd86964a17d227b9eea9dc5815d605578fb6",
+  "app/src/main/res/drawable/bg_round_yellow.xml": "a36bfb7db790fd3bb6da6f782556533d030837fdca453f242460dd0503baad5f",
+  "app/src/main/res/drawable/ic_action_unknown.xml": "224e0f1ce1eb08694b872fd2c4a7aa1e2a634d90640632ad0404b07026654e6d",
+  "app/src/main/res/drawable-nodpi/ic_action_bent.png": "5b292ae2c63913f5d65e9c3a82de94cf7803993610a20c1501e3c3b147171b6c",
+  "app/src/main/res/drawable-nodpi/ic_action_crawl.png": "ebb6340b0c0348c781df880d422cf9d1d365b981526079d962abca04abe27ee9",
+  "app/src/main/res/drawable-nodpi/ic_action_falling.png": "0310f34abc94ae86dfb782a535ad91594c9a36f8fdc4183609ba08ddf9914418",
+  "app/src/main/res/drawable-nodpi/ic_action_lowcrawl.png": "240a0c4dc13062de388122bd338e1ccb30bac3ea5a1835af168113b7cda9a3f2",
+  "app/src/main/res/drawable-nodpi/ic_action_lying.png": "7f97138182177fb5a1328dae1ab6953080bc9ca1a7d6b3a22335cd5365585d14",
+  "app/src/main/res/drawable-nodpi/ic_action_running.png": "325620c34239d077ca892326c874274f1e2bff31b4aa202ad3407c2a3b7bbc02",
+  "app/src/main/res/drawable-nodpi/ic_action_sitting.png": "9cb399d20bfc0900c4ac4fe025748a0b7f7d521613f27323649164ace1ed9a50",
+  "app/src/main/res/drawable-nodpi/ic_action_standing.png": "334ddf2e06d93fd6832ab577b35cc112e80c3f8e4e248d88d088d4c037c72e18",
+  "app/src/main/res/drawable-nodpi/ic_action_walking.png": "f0375c06575c0f0d369f7a44b1bc55f7b3565c098638e6fadde50d0b5f3e1a26"
+}

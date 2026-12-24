@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:id="@+id/helpOverview" android:title="Hướng dẫn sử dụng"/>
+<item android:id="@+id/helpCharts" android:title="Cách đọc biểu đồ"/>
+<item android:id="@+id/helpActions" android:title="11 hành động hỗ trợ"/>
+</menu>

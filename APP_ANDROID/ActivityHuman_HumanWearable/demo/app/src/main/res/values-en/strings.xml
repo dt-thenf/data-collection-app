@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">"Human Activity AI"</string>
+    <string name="overview" formatted="false">"Overview"</string>
+    <string name="report" formatted="false">"Charts"</string>
+    <string name="history" formatted="false">"History"</string>
+    <string name="device" formatted="false">"Settings"</string>
+    <string name="stopped" formatted="false">"Stopped"</string>
+    <string name="ui_text_001" formatted="false">"Creating charts…"</string>
+    <string name="ui_text_002" formatted="false">"Supported activities"</string>
+    <string name="ui_text_003" formatted="false">"11 activities · Swipe to see all"</string>
+    <string name="ui_text_004" formatted="false">"Close"</string>
+    <string name="ui_text_005" formatted="false">"Close activity catalogue"</string>
+    <string name="ui_text_006" formatted="false">"Device connected"</string>
+    <string name="ui_text_007" formatted="false">"Connected successfully. Ready to track your movement."</string>
+    <string name="ui_text_008" formatted="false">"Your device"</string>
+    <string name="ui_text_009" formatted="false">"Continue"</string>
+    <string name="ui_text_010" formatted="false">"View device"</string>
+    <string name="ui_text_011" formatted="false">"Back"</string>
+    <string name="ui_text_012" formatted="false">"Update"</string>
+    <string name="ui_text_013" formatted="false">"Select a newer APK signed with the same key as the installed app. Android will ask you to confirm installation."</string>
+    <string name="ui_text_014" formatted="false">"Download via HTTPS link"</string>
+    <string name="ui_text_015" formatted="false">"Select APK file"</string>
+    <string name="ui_text_016" formatted="false">"Install update"</string>
+    <string name="ui_text_017" formatted="false">"Cancel download"</string>
+    <string name="ui_text_018" formatted="false">"Choose how to update the wearable firmware"</string>
+    <string name="ui_text_019" formatted="false">"Connect via BLE, select the application firmware .bin, then hold the device button for 2 seconds when prompted. Keep the screen on and the device powered."</string>
+    <string name="ui_text_020" formatted="false">"Select .bin firmware"</string>
+    <string name="ui_text_021" formatted="false">"Cancel update"</string>
+    <string name="ui_text_022" formatted="false">"Update over the device Wi-Fi. Choose the correct ESP32-S3 .bin file and keep the device powered."</string>
+    <string name="ui_text_023" formatted="false">"Enable update Wi-Fi"</string>
+    <string name="ui_text_024" formatted="false">"Copy password"</string>
+    <string name="ui_text_025" formatted="false">"1. Connect to the device Wi-Fi"</string>
+    <string name="ui_text_026" formatted="false">"2. Open the update page"</string>
+    <string name="ui_text_027" formatted="false">"Disable update Wi-Fi"</string>
+    <string name="ui_text_028" formatted="false">"This Wi-Fi has no Internet; choose to stay connected when prompted. The first setup requires OTA-enabled firmware installed by cable."</string>
+    <string name="ui_text_029" formatted="false">"Ready"</string>
+    <string name="ui_text_030" formatted="false">"Bluetooth device"</string>
+    <string name="ui_text_031" formatted="false">"Overview"</string>
+    <string name="ui_text_032" formatted="false">"Data collection"</string>
+    <string name="ui_text_033" formatted="false">"Data"</string>
+    <string name="ui_text_034" formatted="false">"History"</string>
+    <string name="ui_text_035" formatted="false">"Settings"</string>
+    <string name="ui_text_036" formatted="false">"Duration: 03:00"</string>
+    <string name="ui_text_037" formatted="false">"View recognized activities  ›"</string>
+    <string name="ui_text_038" formatted="false">"Delete"</string>
+    <string name="ui_text_039" formatted="false">"Activity tracking"</string>
+    <string name="ui_text_040" formatted="false">"Close window and return to Overview"</string>
+    <string name="ui_text_041" formatted="false">"NO RECOGNITION YET"</string>
+    <string name="ui_text_042" formatted="false">"No recognition yet"</string>
+    <string name="ui_text_043" formatted="false">"Waiting for a session"</string>
+    <string name="ui_text_044" formatted="false">"Connect the sensor to start tracking."</string>
+    <string name="ui_text_045" formatted="false">"Confidence"</string>
+    <string name="ui_text_046" formatted="false">"Time"</string>
+    <string name="ui_text_047" formatted="false">"Start recognition"</string>
+    <string name="ui_text_048" formatted="false">"Closing the window does not end the session."</string>
+    <string name="ui_text_049" formatted="false">"Session saved"</string>
+    <string name="ui_text_050" formatted="false">"Not assessed"</string>
+    <string name="ui_text_051" formatted="false">"Activity: --"</string>
+    <string name="ui_text_052" formatted="false">"Samples: --"</string>
+    <string name="ui_text_053" formatted="false">"No assessment yet"</string>
+    <string name="ui_text_054" formatted="false">"Recognition sessions"</string>
+    <string name="ui_text_055" formatted="false">"Delete all"</string>
+    <string name="ui_text_056" formatted="false">"No recognition results yet"</string>
+    <string name="ui_text_057" formatted="false">"Connection status. Tap to open Settings"</string>
+    <string name="ui_text_058" formatted="false">"Not ready"</string>
+    <string name="ui_text_059" formatted="false">"Help"</string>
+    <string name="ui_text_060" formatted="false">"Help: guide and 11 activities"</string>
+    <string name="ui_text_061" formatted="false">"YOUR ACTIVITY"</string>
+    <string name="ui_text_062" formatted="false">"Waiting to start"</string>
+    <string name="ui_text_063" formatted="false">"Connect device"</string>
+    <string name="ui_text_064" formatted="false">"No activities recognized yet"</string>
+    <string name="ui_text_065" formatted="false">"Recent recognized activities. Swipe horizontally or drag the slider below to browse"</string>
+    <string name="ui_text_066" formatted="false">"Recognition history slider. Drag to browse activities"</string>
+    <string name="ui_text_067" formatted="false">"Live charts"</string>
+    <string name="ui_text_068" formatted="false">"Connect device to view"</string>
+    <string name="ui_text_069" formatted="false">"Both"</string>
+    <string name="ui_text_070" formatted="false">"Choose a chart. Currently showing both sensors"</string>
+    <string name="ui_text_071" formatted="false">"Recognition"</string>
+    <string name="ui_text_072" formatted="false">"Sensors"</string>
+    <string name="ui_text_073" formatted="false">"Waiting for comparison data"</string>
+    <string name="ui_text_074" formatted="false">"Acceleration and gyroscope charts on a shared timeline"</string>
+    <string name="ui_text_075" formatted="false">"Connect to track"</string>
+    <string name="ui_text_076" formatted="false">"Tap Connect device above to start."</string>
+    <string name="ui_text_077" formatted="false">"Recognized activities"</string>
+    <string name="ui_text_078" formatted="false">"0 sessions"</string>
+    <string name="ui_text_079" formatted="false">"Tap a session to view details."</string>
+    <string name="ui_text_080" formatted="false">"No sessions yet. Start a session in Overview or Data collection to see results here."</string>
+    <string name="ui_text_081" formatted="false">"Device, data collection and storage"</string>
+    <string name="ui_text_082" formatted="false">"Motion sensor"</string>
+    <string name="ui_text_083" formatted="false">"Activity recognition device"</string>
+    <string name="ui_text_084" formatted="false">"Device status"</string>
+    <string name="ui_text_085" formatted="false">"Information from the latest response."</string>
+    <string name="ui_text_086" formatted="false">"Status"</string>
+    <string name="ui_text_087" formatted="false">"Disconnected"</string>
+    <string name="ui_text_088" formatted="false">"SD card"</string>
+    <string name="ui_text_089" formatted="false">"No data yet"</string>
+    <string name="ui_text_090" formatted="false">"BLE status"</string>
+    <string name="ui_text_091" formatted="false">"Latest response"</string>
+    <string name="ui_text_092" formatted="false">"Appearance"</string>
+    <string name="ui_text_093" formatted="false">"System"</string>
+    <string name="ui_text_094" formatted="false">"Light"</string>
+    <string name="ui_text_095" formatted="false">"Dark"</string>
+    <string name="ui_text_096" formatted="false">"Your choice is saved automatically."</string>
+    <string name="ui_text_097" formatted="false">"Turn on Bluetooth, scan and select a nearby device. Only named devices are shown."</string>
+    <string name="ui_text_098" formatted="false">"Scan devices"</string>
+    <string name="ui_text_099" formatted="false">"Disconnect"</string>
+    <string name="ui_text_100" formatted="false">"No named devices found. Tap Scan devices and bring the sensor closer."</string>
+    <string name="ui_text_101" formatted="false">1. Choose collection mode</string>
+    <string name="ui_text_102" formatted="false">"Separate files"</string>
+    <string name="ui_text_103" formatted="false">"Merged collection"</string>
+    <string name="ui_text_104" formatted="false">Tap an action to select it. During merged recording, tap another action to switch directly.</string>
+    <string name="ui_text_105" formatted="false">"Collection session setup"</string>
+    <string name="ui_text_106" formatted="false">"Record activities in separate files or merge multiple activities into one TXT."</string>
+    <string name="ui_text_107" formatted="false">"Add new activity"</string>
+    <string name="ui_text_108" formatted="false">"Activity to collect"</string>
+    <string name="ui_text_109" formatted="false">"Select an activity and tap Start collection. In merged mode, select the next activity and tap again."</string>
+    <string name="ui_text_110" formatted="false">"Sampling rate"</string>
+    <string name="ui_text_111" formatted="false">"50 Hz: 50 samples/s · 100 Hz: 100 samples/s"</string>
+    <string name="ui_text_112" formatted="false">"Collection duration"</string>
+    <string name="ui_text_113" formatted="false">"Stops automatically after the selected duration."</string>
+    <string name="ui_text_114" formatted="false">"60 seconds"</string>
+    <string name="ui_text_115" formatted="false">4. Control and monitor</string>
+    <string name="ui_text_116" formatted="false">"Not collecting"</string>
+    <string name="ui_text_117" formatted="false">"Received samples"</string>
+    <string name="ui_text_118" formatted="false">"Actual sampling rate"</string>
+    <string name="ui_text_119" formatted="false">"No validation data yet"</string>
+    <string name="ui_text_120" formatted="false">"Current file folder"</string>
+    <string name="ui_text_121" formatted="false">"Current file"</string>
+    <string name="ui_text_122" formatted="false">"Start collection"</string>
+    <string name="ui_text_123" formatted="false">"Stop collection"</string>
+    <string name="ui_text_124" formatted="false">"Statistics are updated from the device. View results when the session ends."</string>
+    <string name="ui_text_125" formatted="false">"Collection session results"</string>
+    <string name="ui_text_126" formatted="false">"Status: —"</string>
+    <string name="ui_text_127" formatted="false">"Time: —"</string>
+    <string name="ui_text_128" formatted="false">"Samples: —"</string>
+    <string name="ui_text_129" formatted="false">"Actual sampling rate: —"</string>
+    <string name="ui_text_130" formatted="false">"Preparing charts…"</string>
+    <string name="ui_text_131" formatted="false">"TXT file management"</string>
+    <string name="ui_text_132" formatted="false">"View data on the device or download a copy to your phone."</string>
+    <string name="ui_text_133" formatted="false">"TXT files"</string>
+    <string name="ui_text_134" formatted="false">"Download file to phone"</string>
+    <string name="ui_text_135" formatted="false">"Downloading file…"</string>
+    <string name="ui_text_136" formatted="false">"Delete files on device"</string>
+    <string name="ui_text_137" formatted="false">"Deleting all TXT files removes data from the device. Download files you want to keep first."</string>
+    <string name="ui_text_138" formatted="false">"Information"</string>
+    <string name="ui_text_139" formatted="false">"Activity status"</string>
+    <string name="ui_text_140" formatted="false">"User guide"</string>
+    <string name="ui_text_141" formatted="false">"Getting started, reading charts and managing data"</string>
+    <string name="ui_text_142" formatted="false">"Supported activities"</string>
+    <string name="ui_text_143" formatted="false">"View activity names and icons"</string>
+    <string name="ui_text_144" formatted="false">"About device"</string>
+    <string name="ui_text_145" formatted="false">"No device selected"</string>
+    <string name="ui_text_146" formatted="false">"Wearable sensor · Bluetooth Low Energy"</string>
+    <string name="ui_text_147" formatted="false">"Connect"</string>
+    <string name="ui_text_148" formatted="false">"Device version"</string>
+    <string name="ui_text_149" formatted="false">"Not provided"</string>
+    <string name="ui_text_150" formatted="false">"Device details"</string>
+    <string name="ui_text_151" formatted="false">"About app"</string>
+    <string name="ui_text_152" formatted="false">"Track movement from your wearable sensor."</string>
+    <string name="ui_text_153" formatted="false">"Version"</string>
+    <string name="ui_text_154" formatted="false">"Software updates"</string>
+    <string name="ui_text_155" formatted="false">"App and wearable"</string>
+    <string name="ui_text_156" formatted="false">"Update app"</string>
+    <string name="ui_text_157" formatted="false">"Update wearable"</string>
+    <string name="ui_text_158" formatted="false">"Stop the current session before updating."</string>
+    <string name="ui_text_159" formatted="false">"Monitor sensors and recognition results"</string>
+    <string name="ui_text_160" formatted="false">"Sensors: view saved files. Recognition: view session results."</string>
+    <string name="ui_text_161" formatted="false">"Sensor data"</string>
+    <string name="ui_text_162" formatted="false">"Chart type"</string>
+    <string name="ui_text_163" formatted="false">"No data selected"</string>
+    <string name="ui_text_164" formatted="false">"Import TXT"</string>
+    <string name="ui_text_165" formatted="false">"Read from SD"</string>
+    <string name="ui_text_166" formatted="false">"No chart data yet"</string>
+    <string name="ui_text_167" formatted="false">"Session saved successfully"</string>
+    <string name="ui_text_168" formatted="false">"Your recognition session has been saved on this phone."</string>
+    <string name="ui_text_169" formatted="false">"RECOGNITION TIME"</string>
+    <string name="ui_text_170" formatted="false">"Review in Data → Recognition."</string>
+    <string name="ui_text_171" formatted="false">"Done"</string>
+    <string name="ui_text_172" formatted="false">"Activity"</string>
+    <string name="ui_text_173" formatted="false">"WALKING"</string>
+    <string name="ui_text_174" formatted="false">"0 samples"</string>
+    <string name="ui_text_175" formatted="false">"ACTIVITY REPORT"</string>
+    <string name="ui_text_176" formatted="false">"Session details"</string>
+    <string name="ui_text_177" formatted="false">"DURATION"</string>
+    <string name="ui_text_178" formatted="false">"ACTIVITY"</string>
+    <string name="ui_text_179" formatted="false">"Close report"</string>
+    <string name="collection_minutes">Minutes</string>
+    <string name="collection_seconds">Seconds</string>
+    <string name="collection_duration_hint">Enter minutes and seconds. Stops automatically when time is up.</string>
+    <string name="collection_duration_error">Minutes: 0–999; seconds: 0–59. Total duration must be greater than 0.</string>
+    <string name="collection_chart_title">Create chart?</string>
+    <string name="collection_chart_message">Collection completed: %1$s. Download the data to create a chart? If skipped, the data stays on the SD card.</string>
+    <string name="collection_chart_yes">Create chart</string>
+    <string name="collection_chart_no">Skip chart</string>
+    <string name="action_gif_pick">Choose action GIF</string>
+    <string name="action_gif_optional">Optional animated GIF · up to 10 MB</string>
+    <string name="action_gif_selected">Animated GIF selected</string>
+    <string name="action_gif_invalid">Choose a valid animated GIF, up to 10 MB.</string>
+    <string name="action_gif_save_failed">Action saved, but GIF could not be saved.</string>
+    <string name="collection_step_action">Choose an action</string>
+    <string name="collection_step_settings">Collection settings</string>
+    <string name="collection_selected_action">Selected: %1$s</string>
+    <string name="action_selected_prefix">Selected. </string>
+    <string name="capture_single_help">Separate files: select an action, set the duration, then start. Recording stops automatically when time is up.</string>
+    <string name="capture_merged_help">Start with your selected action. While recording, tap another action to switch; the device pauses for 1 second and continues in the same file.</string>
+    <string name="collection_switch_action">Switch action</string>
+    <string name="collection_finish_session">Finish session</string>
+    <string name="history_merged_title">Merged collection session</string>
+    <string name="history_merged_hint">Multiple actions · Tap to view session</string>
+    <string name="history_merged_actions">Actions in the merged file</string>
+    <string name="history_samples_suffix"> samples</string>
+    <string name="collection_controls_title">Controls and live metrics</string>
+    <string name="history_ble_snapshot">Data saved on this phone: downloaded SD copy or received BLE samples.</string>
+</resources>

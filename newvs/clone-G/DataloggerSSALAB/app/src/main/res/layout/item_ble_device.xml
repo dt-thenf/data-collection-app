@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="4dp"
+    android:layout_marginVertical="4dp"
+    app:cardBackgroundColor="@color/surface_variant"
+    app:cardCornerRadius="20dp"
+    app:strokeWidth="0dp">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="72dp">
+        <TextView
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:id="@+id/tvBleName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ui_text_030"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp">
+            <TextView
+                android:textSize="12sp"
+                android:textColor="@color/text_secondary"
+                android:id="@+id/tvBleAddress"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="00:00:00:00:00:00"
+                android:layout_weight="1"/>
+            <TextView
+                android:textSize="12sp"
+                android:textColor="@color/text_secondary"
+                android:id="@+id/tvBleRssi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-60 dBm"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,171 @@
+[
+  {
+    "action": "walking",
+    "asset": "app/src/main/assets/action_people/ic_action_walking.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 110,
+    "transparent": true,
+    "source_sha256": "b51a94c80fc52e48c5606e003b5e327545e027b12a4dc945cf8b7c3df3908f7f",
+    "sha256": "c66e43bbb94be0b3dac3bd83ce4d87b2eec859c2112b45c3990040f19f83ce47"
+  },
+  {
+    "action": "standing",
+    "asset": "app/src/main/assets/action_people/ic_action_standing.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 180,
+    "transparent": true,
+    "source_sha256": "ff8082a5e728428df2d9c0182b9a7d7dda9c64913155dd81ab6edfcaea0c3336",
+    "sha256": "956146c0460633eac1fde57cbee5b1897964c2742f35f4142fbb0cd899cbac63"
+  },
+  {
+    "action": "lying",
+    "asset": "app/src/main/assets/action_people/ic_action_lying.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 180,
+    "transparent": true,
+    "source_sha256": "da15af7657a6fd7a9bbe387f3168f2a226edeb457e3c77e7e05104c990d0a9da",
+    "sha256": "235bc87ecea72ef45e8076b55f2cc65aa9ebd5ea1b0d503b02311bfdddddff8d"
+  },
+  {
+    "action": "sitting",
+    "asset": "app/src/main/assets/action_people/ic_action_sitting.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 140,
+    "transparent": true,
+    "source_sha256": "be167d11f95358032aee12400b2abed67643e1139b6caf10a27b5fe4bc5e9caf",
+    "sha256": "c591c59ea560732044274b6425de7094c7553c3fb1ed98abcaeb9bf497c2990a"
+  },
+  {
+    "action": "running",
+    "asset": "app/src/main/assets/action_people/ic_action_running.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 85,
+    "transparent": true,
+    "source_sha256": "bafb77aedf39cff35fb8f31e3a7569fe70c7da863b7ed14aa9c414d1efdf73d0",
+    "sha256": "b468d8401fa4d7565129e6f0b16aae6bdd1212ceaae1848c7a0fbf10cab90c02"
+  },
+  {
+    "action": "bent",
+    "asset": "app/src/main/assets/action_people/ic_action_bent.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 140,
+    "transparent": true,
+    "source_sha256": "ab60a16ca79fd4f13a998ee0b40386139a9c7f48e37ee04379dba523fb771e0d",
+    "sha256": "f2754fd8b7dad5e67fa2f94dc4bff3ac8fc8db042f993ab0df10c942dac2e1d6"
+  },
+  {
+    "action": "lowcrawl",
+    "asset": "app/src/main/assets/action_people/ic_action_lowcrawl.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 140,
+    "transparent": true,
+    "source_sha256": "ee95c4c3bfe19ef4148a44d1666230a104063784581227cddb4cb7e5c5ddefb1",
+    "sha256": "6f0dbf3cb8139209dd37f31ea163e2728e9a11432e3cf69992f3ff41c7f3a008"
+  },
+  {
+    "action": "crawl",
+    "asset": "app/src/main/assets/action_people/ic_action_crawl.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 140,
+    "transparent": true,
+    "source_sha256": "92ed7c6d2abaae5b621abc698a398e9522a78adc387c3770c2b9f638a694870e",
+    "sha256": "22056321258c074f74007936298e2eb7c9d8c5062bd3c8d794c492d768a74cc0"
+  },
+  {
+    "action": "falling",
+    "asset": "app/src/main/assets/action_people/ic_action_falling.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 140,
+    "transparent": true,
+    "source_sha256": "5cbc0afb7896b00afac0b00239f6a45645941676981e555678278a8db398c20a",
+    "sha256": "bf025165e9a5b66c857f57b4ffd5b8720e4e7985e19bb14b5dd36d8610867f3e"
+  },
+  {
+    "action": "climbing",
+    "asset": "app/src/main/assets/action_people/ic_action_climbing.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 140,
+    "transparent": true,
+    "source_sha256": "7f886c523c39ebcd0b216f927f154eaa9d55ef629ca000297438a32608a843a5",
+    "sha256": "011d268907e2bea4a0d4de255b75abe252b3f983685b711072414ec6431b3f9c"
+  },
+  {
+    "action": "jumping",
+    "asset": "app/src/main/assets/action_people/ic_action_jumping.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 110,
+    "transparent": true,
+    "source_sha256": "e38c302a63cdae0d87d91713a95bf6f581ebe3f0066471ff80c3b891e0bcb6df",
+    "sha256": "35a3a37953c11c1b9292dc52e296e0de6b2feb3ea4929d6f3338fbd2975b17ae"
+  },
+  {
+    "action": "recognition",
+    "asset": "app/src/main/assets/action_people/ic_action_recognition.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 180,
+    "transparent": true,
+    "source_sha256": "fd84da32d7a76043360c669b033f81ff7b7e97ffefee865e49d332a6217af981",
+    "sha256": "fb3844e04164195812237cbef7d4ca03f1fea33913bb9fbb8d886979e7661d82"
+  },
+  {
+    "action": "transition",
+    "asset": "app/src/main/assets/action_people/ic_action_transition.png",
+    "dimensions": [
+      1024,
+      512
+    ],
+    "frames": 8,
+    "frame_ms": 140,
+    "transparent": true,
+    "source_sha256": "6748d4840f2eab1c337d586778f04e596169e349949d5938e56d1f37fc0c647a",
+    "sha256": "c9aa63e3bab7f6831555e54102fb8b8b4d430a0c7765a933df0dd9baea1897c4"
+  }
+]

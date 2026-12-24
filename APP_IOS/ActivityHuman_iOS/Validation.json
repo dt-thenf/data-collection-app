@@ -1,0 +1,10 @@
+{
+  "input": "ActivityHuman_iOS_iPadOS (1).zip",
+  "portable_checks": "PASS",
+  "swift_tests_defined": 15,
+  "swift_tests_run": false,
+  "xcode_build_run": false,
+  "device_tests_run": false,
+  "resources": "Original logo, icon and sprite sheets retained; original Android metrics added",
+  "source_checks": "12 app sources referenced; project IDs, scheme, plist, assets and delimiters validated"
+}

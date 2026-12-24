@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Galaxy Z Fold 4 khi mở và các màn hình lớn -->
+    <dimen name="screen_horizontal_padding">48dp</dimen>
+    <dimen name="screen_vertical_padding">20dp</dimen>
+
+    <dimen name="bottom_nav_card_height">94dp</dimen>
+    <dimen name="bottom_nav_content_margin">120dp</dimen>
+    <dimen name="bottom_nav_outer_margin_horizontal">24dp</dimen>
+    <dimen name="bottom_nav_outer_margin_bottom">16dp</dimen>
+    <dimen name="bottom_nav_inner_padding_horizontal">8dp</dimen>
+    <dimen name="bottom_nav_card_corner_radius">34dp</dimen>
+    <dimen name="bottom_nav_elevation">12dp</dimen>
+    <dimen name="bottom_nav_max_width">680dp</dimen>
+
+    <dimen name="nav_item_inset_horizontal">7dp</dimen>
+    <dimen name="nav_item_inset_vertical">8dp</dimen>
+    <dimen name="nav_item_corner_radius">28dp</dimen>
+    <dimen name="nav_icon_size">28dp</dimen>
+</resources>

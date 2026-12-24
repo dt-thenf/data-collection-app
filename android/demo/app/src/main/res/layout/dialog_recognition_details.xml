@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="false"
+    android:background="@drawable/bg_dialog_surface" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ui_text_175" android:textColor="@color/primary" android:textSize="11sp" android:letterSpacing="0.12" android:fontFamily="sans-serif-medium" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/ui_text_176" android:textColor="@color/text_primary" android:textSize="26sp" android:fontFamily="sans-serif-medium" />
+        <TextView android:id="@+id/tvSessionStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="@color/text_secondary" android:textSize="13sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:orientation="horizontal" android:baselineAligned="false">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:background="@drawable/bg_session_metric" android:padding="14dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ui_text_177" android:textSize="10sp" android:textColor="@color/text_secondary" />
+                <TextView android:id="@+id/tvDuration" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textSize="22sp" android:fontFamily="sans-serif-medium" android:textColor="@color/text_primary" />
+            </LinearLayout>
+            <Space android:layout_width="10dp" android:layout_height="1dp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:background="@drawable/bg_session_metric" android:padding="14dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ui_text_178" android:textSize="10sp" android:textColor="@color/text_secondary" />
+                <TextView android:id="@+id/tvActionCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textSize="22sp" android:fontFamily="sans-serif-medium" android:textColor="@color/primary" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/tvStarted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:textSize="13sp" android:textColor="@color/text_secondary" />
+        <TextView android:id="@+id/tvEnded" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textSize="13sp" android:textColor="@color/text_secondary" />
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="18dp" android:layout_marginBottom="18dp" android:background="@color/divider" />
+        <TextView android:id="@+id/tvActionsHeading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ui_text_077" android:textColor="@color/text_primary" android:textSize="16sp" android:fontFamily="sans-serif-medium" />
+        <LinearLayout android:id="@+id/actionRows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="6dp" />
+        <TextView android:id="@+id/tvDetailsNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textColor="@color/text_secondary" android:textSize="12sp" android:lineSpacingExtra="3dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnCloseDetails" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:minHeight="50dp" android:insetTop="0dp" android:insetBottom="0dp" android:text="@string/ui_text_179" android:textAllCaps="false" android:textSize="15sp" android:textColor="@color/on_primary" app:backgroundTint="@color/primary" app:cornerRadius="16dp" />
+    </LinearLayout>
+</ScrollView>

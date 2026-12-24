@@ -1,0 +1,2 @@
+Giao diện v10: 9 hoạt động chính, danh mục icon 3 × 3; giữ trạng thái Đang chuyển, popup nhận diện ở giữa, biểu đồ Acc/Gyro, icon gốc của 9 hoạt động và Sáng/Tối.
+Xem UI_UPDATE_README.md và TRANSITION_DATA_GUIDE.md.

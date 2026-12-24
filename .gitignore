@@ -1,0 +1,33 @@
+# Excluded workspace folders
+/newvs/app_clone/
+
+# Android / Gradle build & cache
+.gradle/
+**/build/
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# iOS / Xcode
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archives, logs & decompiled outputs
+*.zip
+*.log
+decoded/
