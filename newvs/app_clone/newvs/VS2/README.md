@@ -60,7 +60,9 @@ Gửi lệnh lần lượt trong cùng vòng điều phối. Không đồng bộ
 
 ## Sửa và build
 
-Mở VS2 bằng VS Code. Chỉnh Java ở features/com/ssalab/extra. Studio phụ trách màn hình và phiên, Plan lưu JSON, Sensor điều khiển từng GATT, Sequence điều phối thời gian. OpenStudio là nút trong decoded/res/layout/fragment_device.xml. Phần cũ dùng Smali và tài nguyên bản A. Chạy python build.py hoặc Ctrl+Shift+B trên máy đã thiết lập. Đầu ra out/Human-Activity-VS2.apk ký bằng khóa debug. Kiểm tra bằng python verify.py.
+## Sửa và build
+
+Mở VS2 bằng VS Code. Chỉnh Java ở features/com/ssalab/extra. Studio phụ trách màn hình và phiên thu, UiTheme cung cấp token giao diện sáng/tối Material 3, Plan lưu JSON, Sensor điều khiển từng GATT, Sequence điều phối thời gian. OpenStudio là nút trong decoded/res/layout/fragment_device.xml và fragment_workspace.xml. Phần cũ dùng Smali và tài nguyên bản A. Chạy python build.py hoặc Ctrl+Shift+B trên máy đã thiết lập. Đầu ra out/Human-Activity-VS2.apk ký bằng khóa debug. Kiểm tra bằng python verify.py.
 
 Kiểm thử bộ điều phối không cần thiết bị, chạy từ VS2
 
